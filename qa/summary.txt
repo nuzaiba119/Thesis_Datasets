@@ -1,0 +1,23 @@
+
+========================================================================
+SUMMARY
+========================================================================
+BHM      rows  3819 | failed   0 | labelled  3819 | duplicates  965 | upscaled     4 | low readability  2405 | mean OCR_Match 0.738 (n=3819)
+         mean Readability 0.517
+processed/images: 283.1 MB (limit 900 MB)
+OCR: 7586 calls in this run, 44843 s (5.91 s/call on cpu)
+
+COUNTS (input = output images = Excel rows, minus logged failures)
+OK   BHM: inputs=3819 failed=0 expected=3819 rows=3819 files_for_rows=3819 files_in_folder=3819
+OK   every image is 240x240, RGB, PNG: 3819/3819
+OK   Excel header order (first five: ['File_Name', 'Format', 'Sentiment', 'Dataset', 'Type'])
+OK   Excel rows = 3819 (records 3819)
+OK   every Excel row's image exists (3819/3819)
+OK   every hyperlink well-formed and matching config (3819/3819)
+OK   dropdowns on Sentiment (C) and Content_Category (F)
+OK   README sheet present
+OK   CSV (UTF-8 BOM) rows = 3819
+
+CONFIG TO FILL BEFORE UPLOADING: none (links are final)
+errors/warnings log: D:\Thesis\Project run\HAMLET_DataPrep_BHM_ready\HAMLET_DataPrep\output\logs\errors.log
+elapsed: 170 s

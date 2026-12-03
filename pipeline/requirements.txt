@@ -1,0 +1,15 @@
+# Python 3.12 - 3.14 (tested on 3.14). CPU build of PyTorch.
+# For an NVIDIA GPU, install this file first, then requirements-gpu.txt.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+torchvision==0.29.2
+easyocr==1.7.2
+opencv-python-headless==5.0.0.93
+Pillow==13.0.0
+ImageHash==4.3.2
+RapidFuzz==3.14.6
+numpy==2.5.4
+pandas==3.1.1
+openpyxl==3.1.5
+tqdm==4.70.1
+PyYAML==6.0.3

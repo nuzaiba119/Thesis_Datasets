@@ -1,0 +1,19 @@
+# caches, logs, secrets
+cache/
+logs/
+.env
+*.env
+*.tmp
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# editor settings (PyCharm / VS Code)
+.idea/
+.vscode/
+
+# original (raw) dataset folders - never commit them
+# (anchored with a leading / so images/<Dataset>/ is NOT ignored)
+/BHM/

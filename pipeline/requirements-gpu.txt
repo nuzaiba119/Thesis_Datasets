@@ -1,0 +1,7 @@
+# Optional: NVIDIA GPU (CUDA 12.6 build). Makes OCR several times faster.
+# Needs a recent NVIDIA driver (2023 or newer). Install AFTER requirements.txt:
+#   pip install -r requirements-gpu.txt
+# Then run_1_inspect.py should say "NVIDIA GPU usable: YES".
+--index-url https://download.pytorch.org/whl/cu126
+torch==2.14.1+cu126
+torchvision==0.29.1+cu126

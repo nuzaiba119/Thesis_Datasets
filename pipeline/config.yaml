@@ -1,0 +1,75 @@
+# =============================================================================
+# HAMLET data preparation - configuration
+# Relative paths are resolved against the folder that contains THIS file.
+#
+# Only the `datasets:` section is yours to fill in (run_1_inspect.py does most
+# of it for you). Do NOT change `processing:` - the settings must stay identical
+# to the HarMeme / MUTE run so all datasets can be merged and compared.
+# =============================================================================
+
+paths:
+  datasets_root: "datasets"   # put each extracted dataset in its own sub-folder here
+  output_dir: "output"        # everything the pipeline creates goes here
+
+github:
+  github_user: "nuzaiba119"
+  github_repo: "Thesis_Datasets"
+  branch: "main"
+
+processing:                   # keep identical to the HarMeme / MUTE run
+  size: 240
+  mode: pad
+  pad_border_px: 2
+  pad_fallback_rgb: [255, 255, 255]
+  sharpen:
+    enabled: false
+    radius: 1.0
+    percent: 60
+    threshold: 2
+  image_format: png
+  jpeg_quality: 95
+  size_limit_mb: 900
+  phash_max_distance: 5
+  readability_threshold: 0.6
+  sample_seed: 42
+  ocr:
+    gpu: auto                 # uses an NVIDIA GPU automatically if PyTorch can see one
+    paragraph_x_ths: 1.0
+    paragraph_y_ths: 0.5
+  # memes already processed by the team (HarMeme + MUTE): new memes that match
+  # one of them are flagged in Duplicate_Of / Dup_Group
+  reference_hashes: ["reference/hamlet_reference_hashes.csv"]
+
+# -----------------------------------------------------------------------------
+# One entry per dataset. run_1_inspect.py replaces the line below with
+# suggested entries; then check every line marked  # CHECK.
+#   name           short name (letters, digits, . _ -), also the images/<name>/ folder
+#   code           file-name prefix -> <CODE>_00001.png (upper-case, must not be HARM or MUTE)
+#   path           dataset folder inside datasets/
+#   image_dirs     sub-folders holding the images (omit = whole folder)
+#   ocr_languages  [bn, en] for Bengali / code-mixed memes, [en] for English
+#   annotations    label files: {path, format: xlsx|csv|tsv|jsonl|json, split: train|val|test}
+#   annotation_fields  column names: image, label, target, text
+#                  (label can also be a list of 0/1 columns, e.g. ["hate", "not hate"])
+#   label_map      raw label -> {type: clean name, binary: 1 = offensive / 0 = not}
+# -----------------------------------------------------------------------------
+datasets:
+  - name: BHM
+    code: BHM
+    full_name: "Bengali Hateful Memes (BHM)"
+    path: "BHM"
+    image_dirs: ["Memes"]
+    ocr_languages: [bn, en]
+    annotations:
+      - {path: "test_data.csv", format: csv, split: test}
+      - {path: "train_data.csv", format: csv, split: train}
+      - {path: "val_data.csv", format: csv, split: val}
+    annotation_fields:
+      image: "image"
+      label: "Label"
+      target: "Targeted Groups"
+      text: "Text"
+    label_map:
+      "Non Hate": {type: "non hate", binary: 0}
+      "Hate": {type: "hate", binary: 1}
+    citation: "CHECK: authors, year, title, venue"
