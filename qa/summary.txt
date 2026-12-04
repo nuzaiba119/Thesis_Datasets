@@ -4,20 +4,24 @@ SUMMARY
 ========================================================================
 BHM      rows  3819 | failed   0 | labelled  3819 | duplicates  965 | upscaled     4 | low readability  2405 | mean OCR_Match 0.738 (n=3819)
          mean Readability 0.517
-processed/images: 283.1 MB (limit 900 MB)
-OCR: 7586 calls in this run, 44843 s (5.91 s/call on cpu)
+BN-HIB   rows  3286 | failed   0 | labelled  3247 | duplicates  110 | upscaled     1 | low readability  1780 | mean OCR_Match 0.754 (n=3247)
+         mean Readability 0.546
+processed/images: 513.9 MB (limit 900 MB)
+OCR: 6532 calls in this run, 38441 s (5.89 s/call on cpu)
+sharpen QA (Readability default -> sharpened): BHM_03238.png 0.2122 -> 0.2393, BHM_02811.png 0.9818 -> 0.8321, BNHIB_02473.png 0.0186 -> 0.0239, BNHIB_02531.png 0.5269 -> 0.4842
 
 COUNTS (input = output images = Excel rows, minus logged failures)
 OK   BHM: inputs=3819 failed=0 expected=3819 rows=3819 files_for_rows=3819 files_in_folder=3819
-OK   every image is 240x240, RGB, PNG: 3819/3819
+OK   BN-HIB: inputs=3286 failed=0 expected=3286 rows=3286 files_for_rows=3286 files_in_folder=3286
+OK   every image is 240x240, RGB, PNG: 7105/7105
 OK   Excel header order (first five: ['File_Name', 'Format', 'Sentiment', 'Dataset', 'Type'])
-OK   Excel rows = 3819 (records 3819)
-OK   every Excel row's image exists (3819/3819)
-OK   every hyperlink well-formed and matching config (3819/3819)
+OK   Excel rows = 7105 (records 7105)
+OK   every Excel row's image exists (7105/7105)
+OK   every hyperlink well-formed and matching config (7105/7105)
 OK   dropdowns on Sentiment (C) and Content_Category (F)
 OK   README sheet present
-OK   CSV (UTF-8 BOM) rows = 3819
+OK   CSV (UTF-8 BOM) rows = 7105
 
 CONFIG TO FILL BEFORE UPLOADING: none (links are final)
 errors/warnings log: D:\Thesis\Project run\HAMLET_DataPrep_BHM_ready\HAMLET_DataPrep\output\logs\errors.log
-elapsed: 170 s
+elapsed: 39105 s

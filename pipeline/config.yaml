@@ -73,3 +73,25 @@ datasets:
       "Non Hate": {type: "non hate", binary: 0}
       "Hate": {type: "hate", binary: 1}
     citation: "CHECK: authors, year, title, venue"
+
+
+  - name: BN-HIB
+    code: BNHIB
+    full_name: "BN-HIB"            # CHECK: paper theke puro nam likho
+    path: "BN-HIB"
+    image_dirs: ["Images"]
+    ocr_languages: [bn, en]
+    annotations:
+      - {path: "Train Test Val CSV/train.csv", format: csv, split: train}
+      - {path: "Train Test Val CSV/val.csv", format: csv, split: val}
+      - {path: "Train Test Val CSV/test.csv", format: csv, split: test}
+    annotation_fields:
+      image: "image"
+      label: "choice"
+      target: null
+      text: "text"
+    label_map:
+      "Targeted Trolling": {type: "targeted trolling", binary: 1}
+      "Provocative_Trolls": {type: "provocative trolling", binary: 1}
+      "Harmless Trolling": {type: "harmless trolling", binary: 0}
+    citation: "CHECK: authors, year, title, venue"

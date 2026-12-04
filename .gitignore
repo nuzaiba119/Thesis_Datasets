@@ -17,3 +17,4 @@ venv/
 # original (raw) dataset folders - never commit them
 # (anchored with a leading / so images/<Dataset>/ is NOT ignored)
 /BHM/
+/BN-HIB/
