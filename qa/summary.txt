@@ -8,23 +8,26 @@ BN-HIB   rows  3286 | failed   0 | labelled  3247 | duplicates  110 | upscaled  
          mean Readability 0.546
 BanMiMe  rows  2000 | failed   0 | labelled  2000 | duplicates  100 | upscaled   104 | low readability  1015 | mean OCR_Match 0.682 (n=2000)
          mean Readability 0.567
-processed/images: 645.3 MB (limit 900 MB)
-OCR: 3942 calls in this run, 27245 s (6.91 s/call on cpu)
-sharpen QA (Readability default -> sharpened): BHM_03238.png 0.2122 -> 0.2393, BHM_02811.png 0.9818 -> 0.8321, BNHIB_02473.png 0.0186 -> 0.0239, BNHIB_02531.png 0.5269 -> 0.4842, BANMIME_00138.png 0.0113 -> 0.0113, BANMIME_00514.png 0.7327 -> 0.6981
+MultiOFF rows   746 | failed   0 | labelled   740 | duplicates   32 | upscaled     0 | low readability   418 | mean OCR_Match 0.844 (n=740)
+         mean Readability 0.502
+processed/images: 689.0 MB (limit 900 MB)
+OCR: 1448 calls in this run, 7047 s (4.87 s/call on cpu)
+sharpen QA (Readability default -> sharpened): BHM_03238.png 0.2122 -> 0.2393, BHM_02811.png 0.9818 -> 0.8321, BNHIB_02473.png 0.0186 -> 0.0239, BNHIB_02531.png 0.5269 -> 0.4842, BANMIME_00138.png 0.0113 -> 0.0113, BANMIME_00514.png 0.7327 -> 0.6981, MULTIOFF_00223.png 0.0 -> 0.0, MULTIOFF_00609.png 0.2867 -> 0.261
 
 COUNTS (input = output images = Excel rows, minus logged failures)
 OK   BHM: inputs=3819 failed=0 expected=3819 rows=3819 files_for_rows=3819 files_in_folder=3819
 OK   BN-HIB: inputs=3286 failed=0 expected=3286 rows=3286 files_for_rows=3286 files_in_folder=3286
 OK   BanMiMe: inputs=2000 failed=0 expected=2000 rows=2000 files_for_rows=2000 files_in_folder=2000
-OK   every image is 240x240, RGB, PNG: 9105/9105
+OK   MultiOFF: inputs=746 failed=0 expected=746 rows=746 files_for_rows=746 files_in_folder=746
+OK   every image is 240x240, RGB, PNG: 9851/9851
 OK   Excel header order (first five: ['File_Name', 'Format', 'Sentiment', 'Dataset', 'Type'])
-OK   Excel rows = 9105 (records 9105)
-OK   every Excel row's image exists (9105/9105)
-OK   every hyperlink well-formed and matching config (9105/9105)
+OK   Excel rows = 9851 (records 9851)
+OK   every Excel row's image exists (9851/9851)
+OK   every hyperlink well-formed and matching config (9851/9851)
 OK   dropdowns on Sentiment (C) and Content_Category (F)
 OK   README sheet present
-OK   CSV (UTF-8 BOM) rows = 9105
+OK   CSV (UTF-8 BOM) rows = 9851
 
 CONFIG TO FILL BEFORE UPLOADING: none (links are final)
 errors/warnings log: D:\Thesis\Project run\HAMLET_DataPrep_BHM_ready\HAMLET_DataPrep\output\logs\errors.log
-elapsed: 27929 s
+elapsed: 7647 s

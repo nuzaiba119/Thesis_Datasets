@@ -116,3 +116,23 @@ datasets:
       "objectification": {type: "objectification", binary: 1}
       "violence": {type: "violence", binary: 1}
     citation: "CHECK: authors, year, title, venue"
+
+  - name: MultiOFF
+    code: MULTIOFF
+    full_name: "MultiOFF"
+    path: "MultiOFF"
+    image_dirs: ["Labelled Images"]
+    ocr_languages: [en]
+    annotations:
+      - {path: "Split Dataset/Training_meme_dataset.csv", format: csv, split: train}
+      - {path: "Split Dataset/Validation_meme_dataset.csv", format: csv, split: val}
+      - {path: "Split Dataset/Testing_meme_dataset.csv", format: csv, split: test}
+    annotation_fields:
+      image: "image_name"
+      label: "label"
+      target: null
+      text: "sentence"
+    label_map:
+      "Non-offensive": {type: "non-offensive", binary: 0}
+      "offensive": {type: "offensive", binary: 1}
+    citation: "CHECK: authors, year, title, venue"
