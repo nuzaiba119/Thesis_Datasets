@@ -95,3 +95,24 @@ datasets:
       "Provocative_Trolls": {type: "provocative trolling", binary: 1}
       "Harmless Trolling": {type: "harmless trolling", binary: 0}
     citation: "CHECK: authors, year, title, venue"
+
+  - name: BanMiMe
+    code: BANMIME
+    full_name: "BanMiMe"            # CHECK: paper theke puro nam likho
+    path: "BanMiMe"
+    image_dirs: ["test", "train"]
+    ocr_languages: [bn, en]
+    annotations:
+      - {path: "train_data.csv", format: csv, split: train}
+      - {path: "test_data.csv", format: csv, split: test}
+    annotation_fields:
+      image: "image"
+      label: "Label"
+      target: null
+      text: "Text"
+    label_map:
+      "shaming": {type: "shaming", binary: 1}
+      "stereotype": {type: "stereotype", binary: 1}
+      "objectification": {type: "objectification", binary: 1}
+      "violence": {type: "violence", binary: 1}
+    citation: "CHECK: authors, year, title, venue"

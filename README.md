@@ -4,7 +4,7 @@
 
 Cleaned, uniformly formatted meme images (240x240 PNG) with one master sheet (`memes_master.xlsx` / `memes_master.csv`) linking every row to its image on GitHub. Prepared for a thesis comparing how humans and AI models judge memes as offensive or not.
 
-_Generated 2026-12-04 12:43._
+_Generated 2026-12-06 08:31._
 
 ## Contents
 
@@ -12,6 +12,7 @@ _Generated 2026-12-04 12:43._
 |---|---|---|---|
 | BHM | Bengali Hateful Memes (BHM) | 3,819 | bn, en |
 | BN-HIB | BN-HIB | 3,286 | bn, en |
+| BanMiMe | BanMiMe | 2,000 | bn, en |
 
 ```
 images/<Dataset>/<CODE>_00001.png   processed images
@@ -28,6 +29,7 @@ Please cite the original datasets when using this data. The images and labels be
 
 - **BHM** - CHECK: authors, year, title, venue
 - **BN-HIB** - CHECK: authors, year, title, venue
+- **BanMiMe** - CHECK: authors, year, title, venue
 
 ## Label mapping
 
@@ -40,6 +42,10 @@ Please cite the original datasets when using this data. The images and labels be
 | BN-HIB | `Targeted Trolling` | targeted trolling | 1 |
 | BN-HIB | `Provocative_Trolls` | provocative trolling | 1 |
 | BN-HIB | `Harmless Trolling` | harmless trolling | 0 |
+| BanMiMe | `shaming` | shaming | 1 |
+| BanMiMe | `stereotype` | stereotype | 1 |
+| BanMiMe | `objectification` | objectification | 1 |
+| BanMiMe | `violence` | violence | 1 |
 
 ## Processing steps
 
